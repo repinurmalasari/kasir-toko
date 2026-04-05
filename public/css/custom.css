@@ -1,0 +1,19 @@
+/* Warna latar belakang sidebar */
+.main-sidebar {
+    background-color: #26606B;
+    color: white; 
+}
+
+/* Teks & ikon tetap putih biar kontras */
+.main-sidebar .nav-link,
+.main-sidebar .brand-link,
+.main-sidebar .nav-link i {
+    color: #ffffff !important;
+}
+
+/* Warna ketika menu aktif / hover */
+.main-sidebar .nav-link.active,
+.main-sidebar .nav-link:hover {
+    background-color: #338A99 !important; /* hijau tua lebih gelap untuk hover */
+    color: #ffffff !important;
+}
